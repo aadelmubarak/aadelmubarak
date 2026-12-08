@@ -4,7 +4,7 @@
 
 I build at the point where AI meets cybersecurity: using AI to detect attacks, and protecting AI systems from being attacked.
 
-B.Tech in AI & Data Science (3rd year) · Google Cybersecurity Certificate · 3-month cybersecurity internship · Hackathon winner · CTF player
+B.Tech in AI & Data Science (3rd year) · Google Cybersecurity Certificate · Cybersecurity internship at Elevate Labs · Hackathon winner · CTF player
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/aadel-mubarak-66b45b251) [![Lineage](https://img.shields.io/badge/Lineage-Live_demo-2DA44E?style=for-the-badge)](https://secure-rag-pipeline-aadelmubarak.vercel.app) [![AI SOC Lab](https://img.shields.io/badge/AI_SOC_Lab-Live_demo-2DA44E?style=for-the-badge)](https://ai-soc-lab.vercel.app)
 
