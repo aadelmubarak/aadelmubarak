@@ -47,7 +47,6 @@ In a small test on synthetic logs, hidden messages tricked the unprotected AI in
 | Project | What it is |
 |---|---|
 | [Rockfall Prediction](https://github.com/aadelmubarak/rockfall-prediction-aiml) | Dashboard prototype for mine rockfall risk, using sample data. Built with React and TypeScript. |
-| [Deep Learning](https://github.com/aadelmubarak/Deep-Learning) | My deep learning lab exercises |
 
 ## 🔭 What I'm exploring
 
